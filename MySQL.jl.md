@@ -1,6 +1,11 @@
 Package: [MySQL.jl](https://github.com/JuliaDatabases/MySQL.jl)
+
 Implementor: [quinnj](https://github.com/quinnj)
+
 Date: 2018-09-05
+
+GitHub Pull Request: https://github.com/JuliaDatabases/MySQL.jl/pull/117
+
 
 ### Making a MySQL.Query resultset a table
 
